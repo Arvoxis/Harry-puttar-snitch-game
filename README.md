@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.7+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-Google-FF6F00?style=for-the-badge&logo=google&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
@@ -43,7 +43,7 @@
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Python 3.7+
+- Python 3.9+ (pinned mediapipe/numpy need it)
 - A webcam
 - Decent lighting (the hand tracker loves it)
 
@@ -68,7 +68,7 @@ python snitch.py
 
 ## 🕹️ How to Play
 
-1. Run the script — your webcam feed will open
+1. Run the script — your webcam feed opens on the start screen; press **Space** to begin
 2. **Point your index finger** toward the camera
 3. Move your finger to **touch the golden snitch** on screen
 4. Avoid bludgers — they deduct points
@@ -77,6 +77,7 @@ python snitch.py
 **Controls:**
 | Action | Gesture |
 |---|---|
+| Start game | Press `Space` |
 | Catch snitch | Point index finger at it |
 | Quit game | Press `Q` |
 
